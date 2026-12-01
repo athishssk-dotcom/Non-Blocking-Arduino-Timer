@@ -53,5 +53,7 @@ The complete Arduino program is available in `sketch.ino`.
 - Built-in LED blinks every second.
 - Both tasks run simultaneously.
 
+## 9. The output
+![The aurdino output](<Screenshot 2026-12-01 162449.png>)
 ## Author
 Athish Kumar
