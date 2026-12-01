@@ -23,7 +23,7 @@ The Arduino performs two independent tasks at different time intervals without u
 
 ## 4. Circuit Diagram
 
-[circuit Diagram](image.png)
+![circuit diagram](image.png)
 
 ## 5. Working Principle
 
